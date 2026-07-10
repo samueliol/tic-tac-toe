@@ -1,0 +1,27 @@
+#container{
+    background-color: black;
+    display: grid;
+    grid-template-columns: repeat(3, 60px);
+    gap: 2px;
+     width: max-content;
+}
+
+.square {
+  height: 60px;
+  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(255, 255, 255);
+}
+
+.square svg {
+  width: 80%;
+  height: 80%;
+}
+
+.square line {
+  stroke: black;
+  stroke-width: 8;
+  stroke-linecap: round;
+}
